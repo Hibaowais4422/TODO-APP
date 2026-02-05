@@ -1,0 +1,16 @@
+[project]
+name = "giaic-todo-phase1"
+version = "0.1.0"
+description = "GIAIC Hackathon II - Phase I - Console Todo App with In-Memory Storage"
+authors = [
+    {name = "Senior AI Architect", email = "architect@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+license = {text = "MIT"}
+
+[tool.uv]
+dev-dependencies = []
+
+[project.scripts]
+todo-app = "src.main:main"
